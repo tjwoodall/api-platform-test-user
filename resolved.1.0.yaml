@@ -207,6 +207,10 @@ paths:
                   plasticPackagingTaxRegistrationNumber:
                     type: string
                     description: Plastic Packaging Tax registration number.
+                  plasticPackagingTaxRegistrationDate:
+                    type: string
+                    description: Plastic Packaging Tax registration date.
+                    format: date
                 description: Create Individual Response
       deprecated: false
       security:
@@ -557,6 +561,10 @@ paths:
                   pillar2Id:
                     type: string
                     description: Pillar 2 ID
+                  pillar2RegistrationDate:
+                    type: string
+                    description: Pillar 2 registration date.
+                    format: date
                   zReference:
                     type: string
                     description: "ISA Manager Z Reference, in 4-digit format (Znnnn)."
@@ -566,6 +574,10 @@ paths:
                   plasticPackagingTaxRegistrationNumber:
                     type: string
                     description: Plastic Packaging Tax registration number.
+                  plasticPackagingTaxRegistrationDate:
+                    type: string
+                    description: Plastic Packaging Tax registration date.
+                    format: date
                   countryByCountryReportingId:
                     type: string
                     description: Country-by-Country Reporting ID.
@@ -844,6 +856,10 @@ components:
         plasticPackagingTaxRegistrationNumber:
           type: string
           description: Plastic Packaging Tax registration number.
+        plasticPackagingTaxRegistrationDate:
+          type: string
+          description: Plastic Packaging Tax registration date.
+          format: date
       description: Create Individual Response
     create-organisation-request:
       required:
@@ -1161,6 +1177,10 @@ components:
         pillar2Id:
           type: string
           description: Pillar 2 ID
+        pillar2RegistrationDate:
+          type: string
+          description: Pillar 2 registration date.
+          format: date
         zReference:
           type: string
           description: "ISA Manager Z Reference, in 4-digit format (Znnnn)."
@@ -1170,6 +1190,10 @@ components:
         plasticPackagingTaxRegistrationNumber:
           type: string
           description: Plastic Packaging Tax registration number.
+        plasticPackagingTaxRegistrationDate:
+          type: string
+          description: Plastic Packaging Tax registration date.
+          format: date
         countryByCountryReportingId:
           type: string
           description: Country-by-Country Reporting ID.
